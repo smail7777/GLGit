@@ -7,7 +7,7 @@ pathway.o: pathway.c
 main.o: main.c
 
 clean:
-	rm -f ~.o
+	rm -f *.o
 
 mrproper: clean
 	rm -f enzyme
